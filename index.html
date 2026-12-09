@@ -1,0 +1,1121 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Артём — тату-мастер в Москве, м. Бауманская</title>
+  <meta name="description" content="Артём, частный тату-мастер в Москве (м. Бауманская). Чёрно-белая графика и тонкие линии, эскизы с нуля, полная стерильность, запись в Telegram.">
+
+  <!-- Превью ссылки для Telegram / VK (Open Graph) -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:title" content="Артём — тату-мастер в Москве, м. Бауманская">
+  <meta property="og:description" content="Чёрно-белая графика и тонкие линии. Индивидуальные эскизы с нуля, стерильность, запись в Telegram (@artem_ink_msk).">
+  <!-- Когда появится свой домен, лучше вписать полный путь: https://домен.ru/img/work-01.jpg -->
+  <meta property="og:image" content="img/work-01.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Иконка во вкладке браузера (Favicon) -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23111111'/%3E%3Ccircle cx='16' cy='16' r='7' fill='none' stroke='%23f6f5f2' stroke-width='2'/%3E%3Cline x1='16' y1='5' x2='16' y2='27' stroke='%23f6f5f2' stroke-width='2'/%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #f6f5f2;
+      --surface: #faf9f7;
+      --ink: #111111;
+      --muted: #6b6b6b;
+      --line: #dcdad3;
+      --footer-muted: #a3a29d;
+      --footer-line: #2e2e2c;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      margin: 0;
+      background-color: var(--bg);
+      color: var(--ink);
+      font-family: 'Manrope', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      font-size: 16px;
+      line-height: 1.6;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    a:focus-visible {
+      outline: 1px solid currentColor;
+      outline-offset: 3px;
+    }
+
+    section[id],
+    footer[id] {
+      scroll-margin-top: 84px;
+    }
+
+    @media (min-width: 560px) {
+      section[id],
+      footer[id] {
+        scroll-margin-top: 64px;
+      }
+    }
+
+    .wrap {
+      width: 100%;
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 0 16px;
+    }
+
+    @media (min-width: 480px) {
+      .wrap {
+        padding: 0 24px;
+      }
+    }
+
+    @media (min-width: 768px) {
+      .wrap {
+        padding: 0 40px;
+      }
+    }
+
+    .mono {
+      font-family: 'IBM Plex Mono', ui-monospace, SFMono-Regular, monospace;
+      font-size: 11px;
+      line-height: 1.4;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+    }
+
+    @media (min-width: 480px) {
+      .mono {
+        font-size: 12px;
+      }
+    }
+
+    .muted {
+      color: var(--muted);
+    }
+
+    .nowrap {
+      white-space: nowrap;
+    }
+
+    .text-link {
+      color: var(--ink);
+      border-bottom: 1px solid var(--line);
+      transition: border-color 0.2s ease;
+    }
+
+    .text-link:hover {
+      border-color: var(--ink);
+    }
+
+    /* Шапка */
+    .header {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background-color: var(--bg);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .header-inner {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      padding-top: 12px;
+      padding-bottom: 12px;
+    }
+
+    .logo {
+      font-size: 16px;
+      font-weight: 600;
+      line-height: 1.2;
+      letter-spacing: -0.015em;
+      width: fit-content;
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      width: 100%;
+    }
+
+    .nav a {
+      font-size: 13px;
+      font-weight: 500;
+      line-height: 1.2;
+      padding: 3px 0;
+      white-space: nowrap;
+      transition: color 0.2s ease;
+    }
+
+    .nav a:hover {
+      color: var(--muted);
+    }
+
+    @media (min-width: 560px) {
+      .header-inner {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+        gap: 24px;
+        padding-top: 18px;
+        padding-bottom: 18px;
+      }
+
+      .nav {
+        width: auto;
+        justify-content: flex-end;
+        gap: 28px;
+      }
+
+      .nav a {
+        font-size: 14px;
+      }
+    }
+
+    @media (min-width: 768px) {
+      .nav {
+        gap: 36px;
+      }
+    }
+
+    /* Кнопки */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      width: 100%;
+      padding: 15px 26px;
+      background-color: var(--ink);
+      color: var(--bg);
+      border: 1px solid var(--ink);
+      font-family: inherit;
+      font-size: 14px;
+      font-weight: 500;
+      line-height: 1.2;
+      text-align: center;
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+
+    @media (min-width: 420px) {
+      .btn {
+        width: auto;
+        font-size: 15px;
+      }
+    }
+
+    .btn:hover {
+      background-color: transparent;
+      color: var(--ink);
+    }
+
+    .btn svg {
+      flex: none;
+      width: 15px;
+      height: 15px;
+      transition: transform 0.2s ease;
+    }
+
+    .btn:hover svg {
+      transform: translateX(3px);
+    }
+
+    .btn-light {
+      background-color: var(--bg);
+      color: var(--ink);
+      border-color: var(--bg);
+    }
+
+    .btn-light:hover {
+      background-color: transparent;
+      color: var(--bg);
+    }
+
+    /* Первый экран */
+    .hero {
+      padding: 44px 0 32px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    @media (min-width: 768px) {
+      .hero {
+        padding: 88px 0 40px;
+      }
+    }
+
+    .hero-eyebrow {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 4px 10px;
+      color: var(--muted);
+    }
+
+    .hero-title {
+      margin: 20px 0 0;
+      max-width: 960px;
+      font-size: clamp(33px, 6.2vw, 76px);
+      font-weight: 400;
+      line-height: 1.06;
+      letter-spacing: -0.03em;
+    }
+
+    .hero-title .desk-br {
+      display: none;
+    }
+
+    @media (min-width: 640px) {
+      .hero-title {
+        margin-top: 28px;
+      }
+
+      .hero-title .desk-br {
+        display: inline;
+      }
+    }
+
+    .hero-lead {
+      margin: 24px 0 32px;
+      max-width: 490px;
+      font-size: 16px;
+      line-height: 1.65;
+      color: var(--muted);
+    }
+
+    @media (min-width: 768px) {
+      .hero-lead {
+        margin: 32px 0 38px;
+        font-size: 17px;
+      }
+    }
+
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px 24px;
+      margin-top: 48px;
+      padding-top: 18px;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+    }
+
+    @media (min-width: 768px) {
+      .hero-meta {
+        margin-top: 84px;
+        padding-top: 20px;
+      }
+    }
+
+    .hero-meta-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4px 24px;
+    }
+
+    .hero-meta a {
+      transition: color 0.2s ease;
+    }
+
+    .hero-meta a:hover {
+      color: var(--ink);
+    }
+
+    /* Общие секции */
+    .section {
+      padding: 60px 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    @media (min-width: 768px) {
+      .section {
+        padding: 96px 0;
+      }
+    }
+
+    .section-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 8px 24px;
+      margin-bottom: 32px;
+    }
+
+    @media (min-width: 768px) {
+      .section-head {
+        margin-bottom: 44px;
+      }
+    }
+
+    .section-title {
+      margin: 0;
+      font-size: clamp(28px, 4.2vw, 44px);
+      font-weight: 400;
+      line-height: 1.1;
+      letter-spacing: -0.025em;
+    }
+
+    /* Галерея работ */
+    .works-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 24px 12px;
+    }
+
+    @media (min-width: 640px) {
+      .works-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 36px 24px;
+      }
+    }
+
+    .work-card {
+      margin: 0;
+      min-width: 0;
+    }
+
+    .work-frame {
+      position: relative;
+      aspect-ratio: 3 / 4;
+      border: 1px solid var(--line);
+      background-color: var(--surface);
+      overflow: hidden;
+      transition: border-color 0.2s ease;
+    }
+
+    .work-card:hover .work-frame {
+      border-color: #b8b5ad;
+    }
+
+    .work-frame img {
+      position: absolute;
+      inset: 0;
+      z-index: 2;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      filter: grayscale(100%) contrast(1.06);
+      display: block;
+    }
+
+    .work-placeholder {
+      position: absolute;
+      inset: 0;
+    }
+
+    .work-placeholder svg {
+      width: 100%;
+      height: 100%;
+      display: block;
+      stroke: #55534e;
+      stroke-width: 1.25;
+    }
+
+    .work-placeholder svg * {
+      vector-effect: non-scaling-stroke;
+    }
+
+    /* Плашка 18+ */
+    .age-badge {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-top: 28px;
+      max-width: 380px;
+      padding: 14px 16px;
+      border: 1px solid var(--ink);
+    }
+
+    .age-badge strong {
+      flex: none;
+      font-family: 'IBM Plex Mono', ui-monospace, monospace;
+      font-size: 20px;
+      font-weight: 500;
+      line-height: 1;
+    }
+
+    .age-badge span {
+      font-size: 14px;
+      line-height: 1.45;
+    }
+
+    .work-num {
+      position: absolute;
+      top: 10px;
+      left: 12px;
+      font-family: 'IBM Plex Mono', ui-monospace, monospace;
+      font-size: 11px;
+      line-height: 1;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+    }
+
+    .work-hint {
+      position: absolute;
+      bottom: 10px;
+      left: 12px;
+      font-family: 'IBM Plex Mono', ui-monospace, monospace;
+      font-size: 10px;
+      line-height: 1;
+      letter-spacing: 0.02em;
+      color: #55534e;
+    }
+
+    @media (min-width: 768px) {
+      .work-num {
+        top: 14px;
+        left: 16px;
+        font-size: 12px;
+      }
+
+      .work-hint {
+        bottom: 14px;
+        left: 16px;
+        font-size: 11px;
+      }
+    }
+
+    .work-caption {
+      margin-top: 10px;
+      display: flex;
+      align-items: baseline;
+      gap: 6px;
+      font-family: 'IBM Plex Mono', ui-monospace, monospace;
+      font-size: 10.5px;
+      line-height: 1.4;
+      letter-spacing: 0.01em;
+    }
+
+    .work-caption .cap-num {
+      flex: none;
+      color: var(--muted);
+    }
+
+    .work-caption .cap-title {
+      color: var(--ink);
+      min-width: 0;
+    }
+
+    @media (min-width: 420px) {
+      .work-caption {
+        font-size: 11.5px;
+      }
+    }
+
+    @media (min-width: 768px) {
+      .work-caption {
+        margin-top: 12px;
+        font-size: 12px;
+      }
+    }
+
+    .section-note {
+      margin: 28px 0 0;
+      max-width: 560px;
+      font-size: 14px;
+      line-height: 1.6;
+      color: var(--muted);
+    }
+
+    /* О студии и подходе */
+    .about-grid {
+      display: grid;
+      gap: 36px;
+    }
+
+    @media (min-width: 900px) {
+      .about-grid {
+        grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+        gap: 64px;
+        align-items: start;
+      }
+    }
+
+    .about-head .section-title {
+      margin-top: 14px;
+      max-width: 360px;
+    }
+
+    .about-intro {
+      margin: 18px 0 0;
+      max-width: 380px;
+      font-size: 15.5px;
+      color: var(--muted);
+    }
+
+    .points {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      border-top: 1px solid var(--ink);
+    }
+
+    .points li {
+      display: grid;
+      grid-template-columns: 36px minmax(0, 1fr);
+      gap: 12px;
+      padding: 22px 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    @media (min-width: 640px) {
+      .points li {
+        grid-template-columns: 56px minmax(0, 1fr);
+        padding: 26px 0;
+      }
+    }
+
+    .points .mono {
+      color: var(--muted);
+      padding-top: 4px;
+    }
+
+    .points h3 {
+      margin: 0 0 6px;
+      font-size: 18px;
+      font-weight: 600;
+      line-height: 1.3;
+      letter-spacing: -0.015em;
+    }
+
+    .points p {
+      margin: 0;
+      font-size: 15px;
+      line-height: 1.6;
+      color: var(--muted);
+    }
+
+    /* Прайс-лист */
+    .price-table {
+      border-top: 1px solid var(--ink);
+    }
+
+    .price-row {
+      display: grid;
+      grid-template-columns: 36px minmax(0, 1fr);
+      gap: 6px 12px;
+      padding: 22px 0;
+      border-bottom: 1px solid var(--line);
+      align-items: baseline;
+    }
+
+    .price-index {
+      color: var(--muted);
+      grid-row: 1 / span 2;
+      padding-top: 3px;
+    }
+
+    .price-name {
+      margin: 0;
+      font-size: 18px;
+      font-weight: 500;
+      line-height: 1.35;
+      letter-spacing: -0.015em;
+    }
+
+    .price-value {
+      font-size: 20px;
+      font-weight: 500;
+      line-height: 1.25;
+      letter-spacing: -0.02em;
+      font-variant-numeric: tabular-nums;
+      color: var(--ink);
+    }
+
+    .price-value.is-text {
+      font-size: 16px;
+      font-weight: 400;
+      letter-spacing: 0;
+      color: var(--muted);
+    }
+
+    @media (min-width: 640px) {
+      .price-row {
+        grid-template-columns: 56px minmax(0, 1fr) auto;
+        gap: 24px;
+        padding: 28px 0;
+      }
+
+      .price-index {
+        grid-row: auto;
+        padding-top: 0;
+      }
+
+      .price-name {
+        font-size: 20px;
+      }
+
+      .price-value {
+        font-size: 24px;
+        text-align: right;
+        white-space: nowrap;
+      }
+
+      .price-value.is-text {
+        font-size: 17px;
+      }
+    }
+
+    /* Подвал */
+    .footer {
+      background-color: var(--ink);
+      color: var(--bg);
+      padding-top: 64px;
+    }
+
+    @media (min-width: 768px) {
+      .footer {
+        padding-top: 96px;
+      }
+    }
+
+    .footer-eyebrow {
+      color: var(--footer-muted);
+    }
+
+    .footer-title {
+      margin: 16px 0 0;
+      max-width: 680px;
+      font-size: clamp(30px, 5vw, 56px);
+      font-weight: 400;
+      line-height: 1.08;
+      letter-spacing: -0.03em;
+    }
+
+    .footer-lead {
+      margin: 18px 0 32px;
+      max-width: 460px;
+      font-size: 15.5px;
+      line-height: 1.65;
+      color: var(--footer-muted);
+    }
+
+    .footer-actions {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 24px;
+    }
+
+    .footer-handle {
+      display: inline-block;
+      max-width: 100%;
+      font-size: clamp(26px, 5.2vw, 52px);
+      font-weight: 400;
+      line-height: 1.15;
+      letter-spacing: -0.025em;
+      border-bottom: 1px solid #4d4c49;
+      padding-bottom: 4px;
+      overflow-wrap: anywhere;
+      transition: border-color 0.2s ease;
+    }
+
+    .footer-handle:hover {
+      border-color: var(--bg);
+    }
+
+    .footer-info {
+      display: grid;
+      margin-top: 56px;
+      border-top: 1px solid var(--footer-line);
+    }
+
+    .footer-col {
+      padding: 22px 0;
+      border-bottom: 1px solid var(--footer-line);
+    }
+
+    .footer-col:last-child {
+      border-bottom: 0;
+    }
+
+    @media (min-width: 768px) {
+      .footer-info {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        margin-top: 80px;
+      }
+
+      .footer-col {
+        border-bottom: 0;
+        padding: 28px 28px 28px 0;
+      }
+
+      .footer-col + .footer-col {
+        padding-left: 28px;
+        border-left: 1px solid var(--footer-line);
+      }
+    }
+
+    .footer-col .mono {
+      display: block;
+      margin-bottom: 8px;
+      color: var(--footer-muted);
+    }
+
+    .footer-col strong {
+      display: block;
+      font-size: 16px;
+      font-weight: 500;
+      line-height: 1.35;
+    }
+
+    .footer-col p {
+      margin: 4px 0 0;
+      font-size: 14px;
+      line-height: 1.5;
+      color: var(--footer-muted);
+    }
+
+    .footer-col a:hover {
+      text-decoration: underline;
+      text-underline-offset: 4px;
+    }
+
+    .footer-bottom {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 8px 24px;
+      padding: 20px 0 28px;
+      border-top: 1px solid var(--footer-line);
+      color: var(--footer-muted);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      * {
+        transition: none !important;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="header">
+    <div class="wrap header-inner">
+      <a href="#top" class="logo">Артём</a>
+      <nav class="nav" aria-label="Основная навигация">
+        <a href="#works">Работы</a>
+        <a href="#about">О студии</a>
+        <a href="#prices">Цены</a>
+        <a href="#contact">Запись</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Первый экран -->
+    <section class="hero">
+      <div class="wrap">
+        <div class="hero-eyebrow mono">
+          <span class="nowrap">Тату-мастер</span>
+          <span aria-hidden="true">·</span>
+          <span class="nowrap">Москва, м.&nbsp;Бауманская</span>
+        </div>
+
+        <h1 class="hero-title">
+          <span class="nowrap">Чёрно-белая</span> графика<br class="desk-br">
+          и&nbsp;<span class="nowrap">тонкие линии</span>
+        </h1>
+
+        <p class="hero-lead">
+          Рисую эскизы с&nbsp;нуля под вас&nbsp;— без копий с&nbsp;Pinterest. Работаю один в&nbsp;небольшой тихой студии, спокойно и&nbsp;без потока.
+        </p>
+
+        <a class="btn" href="https://t.me/artem_ink_msk" target="_blank" rel="noopener noreferrer">
+          Записаться в Telegram
+          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+            <path d="M1 8h13M9 3l5 5-5 5"/>
+          </svg>
+        </a>
+
+        <div class="hero-meta mono">
+          <div class="hero-meta-group">
+            <span class="nowrap">с 12:00 до 21:00</span>
+            <span class="nowrap">Строго по записи · 18+</span>
+          </div>
+          <a href="https://t.me/artem_ink_msk" target="_blank" rel="noopener noreferrer">@artem_ink_msk</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Галерея работ -->
+    <section class="section" id="works">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 class="section-title">Работы</h2>
+          <span class="mono muted">01–06</span>
+        </div>
+
+        <div class="works-grid">
+          <!-- 01 -->
+          <figure class="work-card">
+            <div class="work-frame">
+              <img src="img/work-01.jpg" alt="Ч/б графика">
+              <div class="work-placeholder" aria-hidden="true">
+                <span class="work-num">01</span>
+                <svg viewBox="0 0 300 400" fill="none" stroke="#dcdad3" stroke-width="1">
+                  <line x1="150" y1="100" x2="150" y2="300"/>
+                  <circle cx="150" cy="200" r="52"/>
+                </svg>
+              </div>
+            </div>
+            <figcaption class="work-caption">
+              <span class="cap-num">01 /</span>
+              <span class="cap-title">Ч/б графика</span>
+            </figcaption>
+          </figure>
+
+          <!-- 02 -->
+          <figure class="work-card">
+            <div class="work-frame">
+              <img src="img/work-02.jpg" alt="Тонкие линии">
+              <div class="work-placeholder" aria-hidden="true">
+                <span class="work-num">02</span>
+                <svg viewBox="0 0 300 400" fill="none" stroke="#dcdad3" stroke-width="1">
+                  <path d="M98 292 C 98 212, 202 188, 202 108"/>
+                </svg>
+              </div>
+            </div>
+            <figcaption class="work-caption">
+              <span class="cap-num">02 /</span>
+              <span class="cap-title">Тонкие линии</span>
+            </figcaption>
+          </figure>
+
+          <!-- 03 -->
+          <figure class="work-card">
+            <div class="work-frame">
+              <img src="img/work-03.jpg" alt="Мини-тату">
+              <div class="work-placeholder" aria-hidden="true">
+                <span class="work-num">03</span>
+                <svg viewBox="0 0 300 400" fill="none" stroke="#dcdad3" stroke-width="1">
+                  <circle cx="150" cy="200" r="24"/>
+                  <line x1="144" y1="200" x2="156" y2="200"/>
+                  <line x1="150" y1="194" x2="150" y2="206"/>
+                </svg>
+              </div>
+            </div>
+            <figcaption class="work-caption">
+              <span class="cap-num">03 /</span>
+              <span class="cap-title">Мини-тату</span>
+            </figcaption>
+          </figure>
+
+          <!-- 04 -->
+          <figure class="work-card">
+            <div class="work-frame">
+              <img src="img/work-04.jpg" alt="Средний размер">
+              <div class="work-placeholder" aria-hidden="true">
+                <span class="work-num">04</span>
+                <svg viewBox="0 0 300 400" fill="none" stroke="#dcdad3" stroke-width="1">
+                  <rect x="102" y="124" width="96" height="152"/>
+                </svg>
+              </div>
+            </div>
+            <figcaption class="work-caption">
+              <span class="cap-num">04 /</span>
+              <span class="cap-title">Средний размер</span>
+            </figcaption>
+          </figure>
+
+          <!-- 05 -->
+          <figure class="work-card">
+            <div class="work-frame">
+              <img src="img/work-05.jpg" alt="Крупный проект">
+              <div class="work-placeholder" aria-hidden="true">
+                <span class="work-num">05</span>
+                <svg viewBox="0 0 300 400" fill="none" stroke="#dcdad3" stroke-width="1">
+                  <rect x="86" y="106" width="128" height="188"/>
+                  <circle cx="150" cy="200" r="44"/>
+                </svg>
+              </div>
+            </div>
+            <figcaption class="work-caption">
+              <span class="cap-num">05 /</span>
+              <span class="cap-title">Крупный проект</span>
+            </figcaption>
+          </figure>
+
+          <!-- 06 -->
+          <figure class="work-card">
+            <div class="work-frame">
+              <img src="img/work-06.jpg" alt="Перекрытие">
+              <div class="work-placeholder" aria-hidden="true">
+                <span class="work-num">06</span>
+                <svg viewBox="0 0 300 400" fill="none" stroke="#dcdad3" stroke-width="1">
+                  <circle cx="150" cy="174" r="48"/>
+                  <circle cx="150" cy="226" r="48"/>
+                </svg>
+              </div>
+            </div>
+            <figcaption class="work-caption">
+              <span class="cap-num">06 /</span>
+              <span class="cap-title">Перекрытие</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- О студии -->
+    <section class="section" id="about">
+      <div class="wrap">
+        <div class="about-grid">
+          <div class="about-head">
+            <span class="mono muted">О студии</span>
+            <h2 class="section-title">Спокойно, чисто и&nbsp;без суеты</h2>
+            <p class="about-intro">
+              Работаю один в&nbsp;небольшой уютной студии на&nbsp;Бауманской. Без пафоса, шумного зала и&nbsp;потоковой текучки.
+            </p>
+            <div class="age-badge">
+              <strong>18+</strong>
+              <span>Работаю строго с&nbsp;18&nbsp;лет.</span>
+            </div>
+          </div>
+
+          <ol class="points">
+            <li>
+              <span class="mono">01</span>
+              <div>
+                <h3>Эскизы с нуля</h3>
+                <p>Рисую под конкретного человека, идею и&nbsp;место на&nbsp;теле. Копии с&nbsp;Pinterest не&nbsp;бью&nbsp;— делаем рисунок, который будет только у&nbsp;вас.</p>
+              </div>
+            </li>
+            <li>
+              <span class="mono">02</span>
+              <div>
+                <h3>Один мастер, без потока</h3>
+                <p>Принимаю строго по&nbsp;записи и&nbsp;закладываю время с&nbsp;запасом. Можно спокойно примерить эскиз, поправить детали и&nbsp;не&nbsp;торопиться на&nbsp;сеансе.</p>
+              </div>
+            </li>
+            <li>
+              <span class="mono">03</span>
+              <div>
+                <h3>Стерильность и уход</h3>
+                <p>Полная стерильность: одноразовые расходники вскрываю при вас. После работы клею заживляющую плёнку и&nbsp;объясняю, как ухаживать за&nbsp;тату.</p>
+              </div>
+            </li>
+            <li>
+              <span class="mono">04</span>
+              <div>
+                <h3>Спокойная атмосфера</h3>
+                <p>В&nbsp;студии тихо и&nbsp;кроме нас никого нет. Всегда есть чай или кофе, а&nbsp;во&nbsp;время сеанса можно делать перерывы, когда нужно.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- Цены -->
+    <section class="section" id="prices">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 class="section-title">Цены</h2>
+          <span class="mono muted">Прайс-лист</span>
+        </div>
+
+        <div class="price-table">
+          <div class="price-row">
+            <span class="price-index mono">01</span>
+            <h3 class="price-name"><span class="nowrap">Мини-тату</span> (до&nbsp;5&nbsp;см)</h3>
+            <div class="price-value">от&nbsp;4&nbsp;000&nbsp;₽</div>
+          </div>
+
+          <div class="price-row">
+            <span class="price-index mono">02</span>
+            <h3 class="price-name">Средний размер</h3>
+            <div class="price-value">от&nbsp;8&nbsp;000&nbsp;₽</div>
+          </div>
+
+          <div class="price-row">
+            <span class="price-index mono">03</span>
+            <h3 class="price-name">Крупные проекты / перекрытие</h3>
+            <div class="price-value is-text">по оценке эскиза</div>
+          </div>
+        </div>
+
+        <p class="section-note">
+          Точная стоимость зависит от&nbsp;размера, детализации и&nbsp;места нанесения. Итоговую цену называю заранее&nbsp;— после обсуждения идеи и&nbsp;эскиза.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <!-- Подвал / Запись -->
+  <footer class="footer" id="contact">
+    <div class="wrap">
+      <span class="footer-eyebrow mono">Запись</span>
+      <h2 class="footer-title">Напишите в&nbsp;Telegram</h2>
+      <p class="footer-lead">
+        Расскажите, какую идею хотите сделать, где и&nbsp;примерно какого размера. Отвечу лично, обсудим эскиз и&nbsp;подберём удобное время.
+      </p>
+
+      <div class="footer-actions">
+        <a class="footer-handle" href="https://t.me/artem_ink_msk" target="_blank" rel="noopener noreferrer">@artem_ink_msk</a>
+        <a class="btn btn-light" href="https://t.me/artem_ink_msk" target="_blank" rel="noopener noreferrer">
+          Написать в Telegram
+          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+            <path d="M1 8h13M9 3l5 5-5 5"/>
+          </svg>
+        </a>
+      </div>
+
+      <div class="footer-info">
+        <div class="footer-col">
+          <span class="mono">Локация</span>
+          <strong>Москва, м.&nbsp;Бауманская</strong>
+          <p>Точный адрес отправляю лично после записи</p>
+        </div>
+
+        <div class="footer-col">
+          <span class="mono">Часы работы</span>
+          <strong>с 12:00 до 21:00</strong>
+          <p>Строго по записи · 18+</p>
+        </div>
+
+        <div class="footer-col">
+          <span class="mono">Связь</span>
+          <strong><a href="https://t.me/artem_ink_msk" target="_blank" rel="noopener noreferrer">@artem_ink_msk</a></strong>
+          <p>Только Telegram</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom mono">
+        <span>Артём · тату-мастер</span>
+        <span>© <span id="year">2026</span></span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
